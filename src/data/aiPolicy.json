@@ -1,0 +1,52 @@
+{
+  "title": "Uso de Inteligência Artificial",
+  "lastUpdated": "20 de junho de 2026",
+  "intro": "No JC Tocantins (https://www.jctocantins.com.br/), ferramentas de inteligência artificial podem ser usadas como apoio técnico e editorial. A responsabilidade final por qualquer conteúdo publicado permanece humana, sob coordenação da redação.",
+  "content": [
+    {
+      "title": "1. IA como ferramenta de apoio",
+      "paragraphs": [
+        "A IA pode ajudar a organizar informações, revisar textos, sugerir estruturas, resumir documentos públicos e melhorar processos internos.",
+        "Ela não substitui a apuração, a checagem, o julgamento editorial nem a responsabilidade da redação."
+      ],
+      "items": [
+        "Supervisão humana: todo conteúdo com apoio relevante de IA deve ser revisado antes da publicação.",
+        "Autoria humana: não atribuímos autoria jornalística a ferramentas de IA.",
+        "Responsabilidade editorial: a redação responde pela linha editorial e pela validação final das publicações."
+      ],
+      "note": ""
+    },
+    {
+      "title": "2. Usos proibidos",
+      "paragraphs": [
+        "JC Tocantins proíbe usos de IA que prejudiquem a confiança do leitor ou a qualidade editorial."
+      ],
+      "items": [
+        "Gerar conteúdo em massa sem apuração, utilidade ou revisão humana.",
+        "Fabricar fontes, declarações, documentos, imagens, números ou fatos.",
+        "Criar conteúdo enganoso, deepfakes, acusações sem base ou material sensível sem validação.",
+        "Publicar respostas de IA como se fossem reportagem própria."
+      ],
+      "note": ""
+    },
+    {
+      "title": "3. Transparência com o leitor",
+      "paragraphs": [
+        "Quando o uso de IA for substancial na criação, estruturação ou edição de um conteúdo, poderemos incluir nota de transparência.",
+        "Conteúdos gerados com apoio de IA a partir de fontes externas devem preservar rastreabilidade, fonte original e revisão humana."
+      ],
+      "items": [],
+      "note": "A clareza sobre processos de produção é parte da confiança editorial."
+    },
+    {
+      "title": "4. Contato",
+      "paragraphs": [
+        "Para dúvidas sobre o uso de IA no portal, entre em contato:",
+        "Responsável editorial: Redação JC Tocantins",
+        "E-mail: redacao@jctocantins.com.br"
+      ],
+      "items": [],
+      "note": ""
+    }
+  ]
+}

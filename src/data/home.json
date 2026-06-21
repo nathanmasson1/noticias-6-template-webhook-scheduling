@@ -1,0 +1,124 @@
+{
+  "hero": {
+    "badge": "Tocantins em tempo real",
+    "title": "Informação regional para entender o Tocantins todos os dias",
+    "subtitle": "JC Tocantins acompanha política, cidades, agronegócio, economia, cultura, segurança, esportes e serviços com linguagem direta, apuração responsável e olhar local.",
+    "ctaPrimary": {
+      "text": "Ler notícias",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Enviar pauta",
+      "href": "/contato"
+    },
+    "image": "/images/tocantins-hero.png",
+    "stats": [
+      {
+        "number": "24h",
+        "label": "radar regional"
+      },
+      {
+        "number": "8",
+        "label": "editorias"
+      },
+      {
+        "number": "TO",
+        "label": "todo o estado"
+      }
+    ],
+    "featured": [
+      {
+        "tag": "Cidades",
+        "title": "Palmas, Araguaína e interior com foco na rotina do leitor"
+      },
+      {
+        "tag": "Política",
+        "title": "Decisões públicas, bastidores e impactos para a população"
+      },
+      {
+        "tag": "Agro",
+        "title": "Produção, logística, mercado, clima e desenvolvimento regional"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "Cidades",
+        "suffix": "",
+        "label": "cotidiano",
+        "detail": "mobilidade, saúde, educação, segurança, obras e serviços"
+      },
+      {
+        "number": "Política",
+        "suffix": "",
+        "label": "poder público",
+        "detail": "governo, Assembleia, prefeituras, câmaras e eleições"
+      },
+      {
+        "number": "Agro",
+        "suffix": "",
+        "label": "economia",
+        "detail": "produção, logística, mercado, clima e inovação no campo"
+      },
+      {
+        "number": "Cultura",
+        "suffix": "",
+        "label": "identidade",
+        "detail": "agenda, música, gastronomia, tradição e memória regional"
+      }
+    ],
+    "brands": [
+      "Cidades",
+      "Política",
+      "Agronegócio",
+      "Economia",
+      "Segurança",
+      "Cultura",
+      "Esportes",
+      "Serviço"
+    ]
+  },
+  "postsGrid": {
+    "label": "Últimas do Tocantins",
+    "title": "O que está movimentando o estado agora",
+    "subtitle": "Notícias, alertas, reportagens e bastidores para acompanhar o Tocantins com clareza.",
+    "limit": 9,
+    "ctaText": "Ver todas as notícias",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre JC Tocantins",
+    "title": "Jornalismo regional com",
+    "titleAccent": "olhar tocantinense",
+    "text1": "JC Tocantins nasceu para acompanhar de perto o que impacta a vida de quem mora, trabalha, empreende e circula pelo estado.",
+    "text2": "A home funciona como uma capa viva do Tocantins, com manchetes claras, serviço público e espaço aberto para leitores enviarem pautas, alertas e boas histórias.",
+    "imagePrimary": "/images/tocantins-redacao.png",
+    "imageSecondary": "/images/tocantins-jalapao.png",
+    "ctaPrimary": {
+      "text": "Conheça a redação",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Tocantins de perto",
+        "description": "Cobrimos decisões e acontecimentos pelo impacto prático na vida de quem mora nas cidades e no interior."
+      },
+      {
+        "number": "02",
+        "title": "Serviço para a rotina",
+        "description": "Explicamos prazos, mudanças, interdições, oportunidades, alertas e informações úteis."
+      },
+      {
+        "number": "03",
+        "title": "Escuta da comunidade",
+        "description": "Recebemos sugestões, denúncias, agendas e histórias de interesse público de todo o estado."
+      }
+    ]
+  }
+}

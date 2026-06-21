@@ -1,0 +1,42 @@
+{
+    "items": [
+        {
+            "label": "Home",
+            "href": "/",
+            "showCategories": false
+        },
+        {
+            "label": "Cidades",
+            "href": "/blog?cat=cidades",
+            "showCategories": false
+        },
+        {
+            "label": "Política",
+            "href": "/blog?cat=politica"
+        },
+        {
+            "label": "Agronegócio",
+            "href": "/blog?cat=agronegocio"
+        },
+        {
+            "label": "Economia",
+            "href": "/blog?cat=economia"
+        },
+        {
+            "label": "Segurança",
+            "href": "/blog?cat=seguranca"
+        },
+        {
+            "label": "Cultura",
+            "href": "/blog?cat=cultura"
+        },
+        {
+            "label": "Esportes",
+            "href": "/blog?cat=esportes"
+        },
+        {
+            "label": "Serviço",
+            "href": "/blog?cat=servico"
+        }
+    ]
+}

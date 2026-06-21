@@ -1,0 +1,77 @@
+{
+  "title": "Termos de Uso",
+  "lastUpdated": "20 de junho de 2026",
+  "intro": "Bem-vindo ao JC Tocantins (https://www.jctocantins.com.br/). Ao acessar e utilizar este portal, você concorda com estes Termos de Uso, que regulam a navegação, o uso do conteúdo e a interação com nossos canais.",
+  "content": [
+    {
+      "title": "1. Aceitação dos termos",
+      "paragraphs": [
+        "O uso deste site implica aceitação destes Termos de Uso.",
+        "Se você não concorda com qualquer parte das condições aqui descritas, recomendamos que não utilize o portal.",
+        "JC Tocantins pode atualizar estes termos para refletir mudanças legais, editoriais, comerciais ou tecnológicas."
+      ],
+      "items": [],
+      "note": ""
+    },
+    {
+      "title": "2. Conteúdo e propriedade intelectual",
+      "paragraphs": [
+        "Textos, imagens, vídeos, marcas, logotipos, gráficos, bancos de dados, layouts e materiais editoriais publicados no portal pertencem ao JC Tocantins ou a seus licenciantes, salvo indicação em contrário."
+      ],
+      "items": [
+        "Uso permitido: você pode ler, compartilhar links e citar pequenos trechos para fins informativos, preservando autoria, contexto e link para a publicação original.",
+        "Uso proibido: não é permitido copiar integralmente, republicar, raspar por scraping, vender, reescrever sem crédito ou usar o conteúdo de forma enganosa.",
+        "Citações: trechos curtos podem ser usados com crédito visível ao JC Tocantins e link para a fonte original."
+      ],
+      "note": ""
+    },
+    {
+      "title": "3. Natureza da informação",
+      "paragraphs": [
+        "O conteúdo publicado tem finalidade jornalística, informativa e de serviço.",
+        "Embora busquemos precisão, informações como horários, preços, serviços públicos, agendas, condições de trânsito, clima e comunicados oficiais podem mudar por decisão de terceiros."
+      ],
+      "items": [
+        "O conteúdo não substitui orientação profissional específica em temas médicos, jurídicos, financeiros, administrativos ou de segurança.",
+        "Links externos podem levar a sites de terceiros, cujos conteúdos, segurança e políticas não são controlados pelo JC Tocantins.",
+        "Pedidos de correção podem ser enviados pelos canais oficiais da redação."
+      ],
+      "note": ""
+    },
+    {
+      "title": "4. Participação do usuário",
+      "paragraphs": [
+        "Valorizamos a participação de leitores, moradores e fontes locais do Tocantins.",
+        "Comentários, mensagens, denúncias e sugestões podem ser moderados quando necessário."
+      ],
+      "items": [
+        "É proibido publicar ameaças, discurso de ódio, assédio, discriminação, spam, golpes, links maliciosos ou informações falsas deliberadas.",
+        "Não envie dados pessoais de terceiros sem autorização ou informações que coloquem pessoas em risco.",
+        "O envio de sugestão de pauta não garante publicação e depende de critérios editoriais, checagem e interesse público."
+      ],
+      "note": ""
+    },
+    {
+      "title": "5. Publicidade e parcerias",
+      "paragraphs": [
+        "O portal pode exibir anúncios, links comerciais, conteúdos patrocinados, projetos especiais e parcerias para sustentar sua operação."
+      ],
+      "items": [
+        "Conteúdos pagos serão identificados de forma clara.",
+        "Publicidade não determina a linha editorial, a apuração ou a publicação de correções.",
+        "Links comerciais podem usar atributos técnicos apropriados, como rel=\"sponsored\" ou rel=\"nofollow\"."
+      ],
+      "note": ""
+    },
+    {
+      "title": "6. Transparência e contato",
+      "paragraphs": [
+        "Este portal opera com compromisso de transparência editorial.",
+        "E-mail de contato: redacao@jctocantins.com.br",
+        "Endereço editorial: Tocantins, Brasil"
+      ],
+      "items": [],
+      "note": ""
+    }
+  ]
+}

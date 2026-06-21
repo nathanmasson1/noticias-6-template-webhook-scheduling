@@ -1,0 +1,58 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/process-sequences",
+      "schedule": "0 8 * * *"
+    },
+    {
+      "path": "/api/cron/publish-scheduled",
+      "schedule": "0 0 * * *"
+    },
+    {
+      "path": "/api/cron/import-news",
+      "schedule": "0 17 * * *"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/2018/02/16/nao-tinhamos-recursos-para-tocar-em-frente-justifica-blairo-maggi-sobre-projeto-do-matopiba",
+      "destination": "/nao-tinhamos-recursos-para-tocar-em-frente-justifica-blairo-maggi-sobre-projeto-do-matopiba",
+      "permanent": true
+    },
+    {
+      "source": "/2017/12/11/estudante-de-palmas-representa-o-tocantins-em-jornada-espacial",
+      "destination": "/estudante-de-palmas-representa-o-tocantins-em-jornada-espacial",
+      "permanent": true
+    },
+    {
+      "source": "/2018/02/11/olimpiada-brasileira-de-astronomia-e-astronautica-tem-inscricoes-abertas",
+      "destination": "/olimpiada-brasileira-de-astronomia-e-astronautica-tem-inscricoes-abertas",
+      "permanent": true
+    },
+    {
+      "source": "/2017/11/10/as-escovas-de-dente-ultramacias-sao-mesmo-a-melhor-opcao",
+      "destination": "/as-escovas-de-dente-ultramacias-sao-mesmo-a-melhor-opcao",
+      "permanent": true
+    },
+    {
+      "source": "/2018/07/16/novo-robo-serve-como-guia-em-aeroportos-e-ainda-carrega-suas-malas",
+      "destination": "/novo-robo-serve-como-guia-em-aeroportos-e-ainda-carrega-suas-malas",
+      "permanent": true
+    },
+    {
+      "source": "/2018/05/11/simulacao-de-delivery-com-drone-ocorre-pela-primeira-vez-no-brasil",
+      "destination": "/simulacao-de-delivery-com-drone-ocorre-pela-primeira-vez-no-brasil",
+      "permanent": true
+    },
+    {
+      "source": "/2018/05/09/evento-fortalece-parceria-entre-ucs-e-territorios-quilombolas",
+      "destination": "/evento-fortalece-parceria-entre-ucs-e-territorios-quilombolas",
+      "permanent": true
+    },
+    {
+      "source": "/author/redacao",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}

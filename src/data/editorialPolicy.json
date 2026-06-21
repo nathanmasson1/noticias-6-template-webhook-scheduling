@@ -1,0 +1,68 @@
+{
+  "title": "Política Editorial",
+  "lastUpdated": "20 de junho de 2026",
+  "intro": "JC Tocantins (https://www.jctocantins.com.br/) é um portal de notícias regional e independente, dedicado a informar leitores do Tocantins com precisão, contexto e responsabilidade pública.",
+  "content": [
+    {
+      "title": "1. Independência e interesse público",
+      "paragraphs": [
+        "Nossa cobertura é orientada pelo impacto real das informações na vida de quem vive Tocantins.",
+        "O portal está sob responsabilidade editorial da Redação JC Tocantins."
+      ],
+      "items": [
+        "Independência editorial: não permitimos que anunciantes, parceiros comerciais, partidos, governos ou grupos de interesse determinem a linha editorial do portal.",
+        "Interesse público: priorizamos temas como cidades, política, agronegócio, economia, segurança, cultura, esportes, serviços, meio ambiente e cotidiano.",
+        "Transparência comercial: conteúdos patrocinados, publicidade e parcerias devem ser identificados de forma clara para o leitor."
+      ],
+      "note": ""
+    },
+    {
+      "title": "2. Apuração, fontes e correções",
+      "paragraphs": [
+        "Buscamos publicar informações verificadas, contextualizadas e úteis, com atenção especial a pautas de serviço e temas sensíveis.",
+        "Quando uma informação depender de fonte externa, comunicado oficial, base pública ou documento, procuramos indicar a origem de forma clara."
+      ],
+      "items": [
+        "Checagem proporcional: quanto maior o impacto da pauta, maior deve ser o rigor de verificação antes da publicação.",
+        "Fontes locais: valorizamos moradores, especialistas, órgãos públicos, documentos, entidades, trabalhadores, produtores e iniciativas comunitárias do Tocantins.",
+        "Correções: erros factuais são corrigidos com transparência, conforme nossa Política de Correções e Retratações."
+      ],
+      "note": ""
+    },
+    {
+      "title": "3. Autoria, responsabilidade e clareza",
+      "paragraphs": [
+        "A confiança do leitor depende de saber quem produz, edita e responde pela informação publicada.",
+        "Sempre que aplicável, os conteúdos apresentam autoria, crédito da redação ou identificação do responsável editorial."
+      ],
+      "items": [
+        "Responsabilidade editorial: a Redação JC Tocantins responde pela linha editorial e pela validação final das publicações.",
+        "Rastreabilidade: buscamos preservar links, referências, datas e contexto para facilitar a verificação pelo leitor.",
+        "Clareza: títulos, chamadas e imagens não devem prometer algo diferente do conteúdo entregue."
+      ],
+      "note": ""
+    },
+    {
+      "title": "4. Uso de inteligência artificial",
+      "paragraphs": [
+        "Ferramentas de inteligência artificial podem apoiar pesquisa, organização, revisão e estruturação editorial, mas não substituem julgamento humano, checagem de fatos ou responsabilidade jornalística."
+      ],
+      "items": [
+        "Todo conteúdo com apoio substancial de IA deve passar por curadoria, revisão e validação humana antes da publicação.",
+        "Não usamos IA para fabricar fatos, fontes, imagens enganosas, declarações falsas ou textos em massa sem valor editorial.",
+        "Quando o uso de IA for relevante para a produção de uma matéria, poderemos informar o leitor por meio de nota editorial."
+      ],
+      "note": ""
+    },
+    {
+      "title": "5. Contato com a redação",
+      "paragraphs": [
+        "Recebemos sugestões de pauta, pedidos de correção, documentos, agendas e feedbacks editoriais da comunidade do Tocantins.",
+        "Responsável editorial: Redação JC Tocantins",
+        "E-mail profissional: redacao@jctocantins.com.br"
+      ],
+      "items": [],
+      "note": ""
+    }
+  ]
+}

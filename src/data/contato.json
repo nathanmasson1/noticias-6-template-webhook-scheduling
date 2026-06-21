@@ -1,0 +1,69 @@
+{
+  "seo": {
+    "title": "Contato",
+    "description": "Entre em contato com JC Tocantins para sugestão de pauta, agenda, correção ou parceria editorial.",
+    "image": "/images/tocantins-hero.png"
+  },
+  "hero": {
+    "label": "Contato",
+    "title": "Fale",
+    "titleAccent": "com a redação",
+    "subtitle": "Tem uma notícia, aviso de bairro, evento ou informação de interesse público? Envie para JC Tocantins."
+  },
+  "methods": [
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"/><polyline points=\"22,6 12,13 2,6\"/></svg>",
+      "title": "E-mail",
+      "detail": "redacao@jctocantins.com.br",
+      "description": "Envie sua notícia, pauta ou correção."
+    },
+    {
+      "icon": "<svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/></svg>",
+      "title": "Instagram",
+      "detail": "@jctocantins",
+      "description": "Acompanhe chamadas, bastidores e alertas do estado."
+    }
+  ],
+  "form": {
+    "title": "Envie uma mensagem",
+    "subtitle": "Preencha o formulário abaixo e retornaremos o mais breve possível.",
+    "nameLabel": "Nome",
+    "namePlaceholder": "Seu nome",
+    "emailLabel": "E-mail",
+    "emailPlaceholder": "seu@email.com",
+    "subjectLabel": "Assunto",
+    "subjectPlaceholder": "Selecione um assunto",
+    "subjects": [
+      { "value": "sugestao", "label": "Sugestão de pauta" },
+      { "value": "agenda", "label": "Agenda cultural" },
+      { "value": "correcao", "label": "Correção de informação" },
+      { "value": "parceria", "label": "Proposta de parceria" },
+      { "value": "outro", "label": "Outro" }
+    ],
+    "messageLabel": "Mensagem",
+    "messagePlaceholder": "Conte o que está acontecendo no Tocantins...",
+    "submitText": "Enviar mensagem",
+    "successText": "Mensagem enviada!"
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "q": "Posso sugerir uma pauta?",
+        "a": "Sim. Envie local, data, contatos e detalhes para a redação checar as informações."
+      },
+      {
+        "q": "Divulgam eventos?",
+        "a": "Sim, quando a agenda tem interesse público e as informações podem ser verificadas."
+      },
+      {
+        "q": "Como pedir uma correção?",
+        "a": "Informe o link da publicação, o trecho questionado e a fonte correta para verificação."
+      },
+      {
+        "q": "Fazem parcerias?",
+        "a": "Sim, desde que a parceria respeite independência editorial e transparência com o leitor."
+      }
+    ]
+  }
+}

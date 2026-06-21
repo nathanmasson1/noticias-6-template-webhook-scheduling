@@ -1,0 +1,127 @@
+{
+    "googleAnalytics": {
+        "measurementId": ""
+    },
+    "metaPixel": {
+        "pixelId": ""
+    },
+    "socialShare": {
+        "enabled": true,
+        "sectionTitle": "Compartilhe nas redes sociais",
+        "platforms": [
+            "facebook",
+            "twitter",
+            "whatsapp",
+            "linkedin",
+            "telegram",
+            "pinterest"
+        ],
+        "style": "icon"
+    },
+    "cookieConsent": {
+        "enabled": false,
+        "headline": "Privacidade e Cookies",
+        "description": "Utilizamos cookies para melhorar sua experiência. Ao clicar em \"Aceitar\", você concorda com nossa política de privacidade.",
+        "buttonAccept": "Aceitar",
+        "buttonReject": "Ler política",
+        "rejectUrl": "/privacidade",
+        "position": "bottom"
+    },
+    "seo": {
+        "enabled": true,
+        "orgName": "JC Tocantins",
+        "orgLogo": "/favicon.svg",
+        "sameAs": [],
+        "articleSchema": true,
+        "breadcrumbSchema": true,
+        "websiteSchema": true
+    },
+    "relatedPosts": {
+        "enabled": true,
+        "count": 3
+    },
+    "adsense": {
+        "publisherId": ""
+    },
+    "redirects": {
+        "enabled": true
+    },
+    "ai": {
+        "provider": "openai",
+        "apiKey": "",
+        "pexelsApiKey": "",
+        "openaiApiKey": "",
+        "geminiApiKey": ""
+    },
+    "aiNews": {
+        "enabled": false,
+        "feedUrl": "https://conexaoto.com.br/feed/",
+        "portalUrl": "https://conexaoto.com.br/",
+        "author": "Mauro Mars",
+        "category": "cidades",
+        "blockedTitleKeywords": [
+            "morre",
+            "morte",
+            "assassinato",
+            "assassino",
+            "UTI",
+            "morreu",
+            "acidente",
+            "feminicídio"
+        ],
+        "reporterImages": [
+            "/uploads/reporters/1782063902505-reporter1.jpg",
+            "/uploads/reporters/1782063957711-reporter2.jpg",
+            "/uploads/reporters/1782064189200-reporter3.jpg"
+        ],
+        "maxItemsPerRun": 1,
+        "importedSources": [
+            "https://conexaoto.com.br/2026/06/20/guincho-hidraulico-dobravel-2-toneladas-sata-testado-e-aprovado"
+        ],
+        "importedGuids": [
+            "https://conexaoto.com.br/2026/06/20/guincho-hidraulico-dobravel-2-toneladas-sata-testado-e-aprovado"
+        ],
+        "lastRunAt": "2026-06-21T17:45:22.481Z"
+    },
+    "searchConsole": {
+        "verificationTag": "",
+        "siteUrl": "",
+        "serviceAccountJson": ""
+    },
+    "affiliates": {
+        "enabled": true,
+        "amazonTag": "",
+        "defaultButtonText": "Ver oferta",
+        "buttonColor": "#176b3a",
+        "showPrices": true,
+        "showRatings": true,
+        "showProscons": true,
+        "showBadges": true,
+        "disclaimer": "Este artigo pode conter links comerciais. Podemos receber uma comissão por compras feitas através deles, sem custo adicional para você.",
+        "showDisclaimer": true
+    },
+    "emailList": {
+        "brevoApiKey": "",
+        "brevoListId": "",
+        "popup": {
+            "enabled": false,
+            "headline": "Inscreva-se na nossa newsletter",
+            "subheadline": "Receba as principais notícias do Tocantins no seu e-mail.",
+            "triggerType": "scroll",
+            "triggerValue": 20,
+            "showOnce": false
+        },
+        "sidebar": {
+            "enabled": false,
+            "headline": "Newsletter",
+            "subheadline": "Junte-se a nossos leitores."
+        },
+        "inline": {
+            "enabled": false,
+            "headline": "Gostando do conteúdo?",
+            "subheadline": "Receba notícias como esta direto no seu e-mail.",
+            "position": 3
+        },
+        "sequences": []
+    }
+}

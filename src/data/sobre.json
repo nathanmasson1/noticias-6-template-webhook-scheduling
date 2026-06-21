@@ -1,0 +1,95 @@
+{
+  "seo": {
+    "title": "Sobre",
+    "description": "Conheça JC Tocantins, portal regional de notícias, serviços, política, agronegócio, cultura e histórias do estado.",
+    "image": "/images/tocantins-hero.png"
+  },
+  "hero": {
+    "label": "Sobre nós",
+    "title": "Jornalismo regional",
+    "titleAccent": "com compromisso público",
+    "subtitle": "Acompanhamos o Tocantins com informação útil, escuta da comunidade e compromisso com a checagem."
+  },
+  "story": {
+    "label": "Nossa história",
+    "title": "Uma redação para",
+    "titleAccent": "um estado em movimento",
+    "paragraphs": [
+      "JC Tocantins nasce para aproximar a informação pública da rotina de quem mora, trabalha, estuda, empreende e circula pelo estado.",
+      "Falamos sobre cidades, política, agronegócio, economia, segurança, cultura, serviços, esportes e personagens locais com linguagem direta.",
+      "Nosso compromisso é publicar conteúdo útil, checado e aberto às contribuições da comunidade."
+    ],
+    "stats": [
+      { "number": "139", "label": "municípios" },
+      { "number": "8", "label": "editorias" },
+      { "number": "24h", "label": "radar regional" },
+      { "number": "100%", "label": "Tocantins" }
+    ]
+  },
+  "values": {
+    "label": "Nossos valores",
+    "title": "O que nos guia",
+    "subtitle": "Cada publicação nasce para informar melhor quem vive Tocantins.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Proximidade",
+        "text": "As cidades, as comunidades, o campo, o comércio e os serviços públicos entram no centro da pauta."
+      },
+      {
+        "number": "02",
+        "title": "Serviço público",
+        "text": "Priorizamos informações que ajudam o leitor a se orientar no dia a dia."
+      },
+      {
+        "number": "03",
+        "title": "Checagem",
+        "text": "Apuramos dados, ouvimos fontes e corrigimos quando necessário."
+      },
+      {
+        "number": "04",
+        "title": "Comunidade",
+        "text": "Valorizamos histórias, iniciativas e personagens que fazem Tocantins acontecer."
+      }
+    ]
+  },
+  "timeline": {
+    "label": "Cobertura",
+    "title": "O que acompanhamos",
+    "items": [
+      {
+        "year": "Cidades",
+        "title": "Rotina dos municípios",
+        "text": "Zeladoria, trânsito, obras, segurança, saúde, educação e demandas locais."
+      },
+      {
+        "year": "Política",
+        "title": "Decisões públicas",
+        "text": "Governo, Assembleia, prefeituras, câmaras, eleições e medidas que afetam a população."
+      },
+      {
+        "year": "Agro",
+        "title": "Campo e economia",
+        "text": "Produção, logística, mercado, clima, infraestrutura e desenvolvimento regional."
+      },
+      {
+        "year": "Cultura",
+        "title": "Identidade e memória",
+        "text": "Eventos, artistas, festas, gastronomia, tradição, esporte e histórias de gente."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Tem uma história do Tocantins?",
+    "titleAccent": "Envie para a redação.",
+    "text": "Sua sugestão pode virar nota, reportagem, entrevista ou alerta de serviço.",
+    "ctaPrimary": {
+      "text": "Enviar notícia",
+      "href": "/contato"
+    },
+    "ctaSecondary": {
+      "text": "Ler notícias",
+      "href": "/blog"
+    }
+  }
+}

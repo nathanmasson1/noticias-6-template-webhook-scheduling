@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 104" role="img" aria-labelledby="logo-title logo-desc">
+  <title id="logo-title">JC Tocantins</title>
+  <desc id="logo-desc">Logo editorial do portal JC Tocantins</desc>
+  <rect width="520" height="104" fill="none"/>
+  <g transform="translate(8 10)">
+    <rect x="0" y="0" width="84" height="84" rx="8" fill="#176b3a"/>
+    <path d="M18 22h20v8h-6v24c0 12-7 18-18 18h-4v-8h4c6 0 10-3 10-10V30h-6z" fill="#ffffff"/>
+    <path d="M51 21c12 0 21 8 23 19h-9c-2-7-7-11-14-11-11 0-18 8-18 21s7 21 18 21c7 0 13-4 15-12h9c-2 12-12 20-24 20-16 0-27-12-27-29s11-29 27-29z" fill="#f2c14e"/>
+    <path d="M62 13l4 8 8 4-8 4-4 8-4-8-8-4 8-4z" fill="#ffffff"/>
+  </g>
+  <g transform="translate(112 18)">
+    <text x="0" y="34" fill="#10231a" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="800">JC</text>
+    <text x="58" y="34" fill="#176b3a" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800" letter-spacing="0">Tocantins</text>
+    <text x="1" y="62" fill="#4b6255" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">JORNALISMO REGIONAL</text>
+    <rect x="1" y="74" width="180" height="5" rx="2.5" fill="#f2c14e"/>
+    <rect x="190" y="74" width="62" height="5" rx="2.5" fill="#d14b2f"/>
+  </g>
+</svg>

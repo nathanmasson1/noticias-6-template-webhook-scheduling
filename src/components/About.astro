@@ -1,0 +1,237 @@
+---
+interface Props { data?: any; }
+const d = Astro.props.data || {};
+const label = d.label || 'Sobre JC Tocantins';
+const title = d.title || 'Jornalismo regional com';
+const titleAccent = d.titleAccent || 'olhar tocantinense';
+const text1 = d.text1 || 'JC Tocantins nasceu para acompanhar de perto o que impacta a vida de quem mora, trabalha, empreende e circula pelo estado.';
+const text2 = d.text2 || 'Nossa home funciona como uma capa viva do Tocantins, com manchetes claras, serviço público e espaço aberto para leitores enviarem pautas.';
+const ctaPrimary = d.ctaPrimary || { text: 'Conheça a redação', href: '/sobre' };
+const ctaSecondary = d.ctaSecondary || { text: 'Fale conosco', href: '/contato' };
+const imagePrimary = d.imagePrimary || '/images/tocantins-redacao.png';
+const imageSecondary = d.imageSecondary || '/images/tocantins-jalapao.png';
+const features = d.features || [
+  { number: '01', title: 'Tocantins de perto', description: 'Cobrimos decisões e acontecimentos pelo impacto prático na vida dos leitores.' },
+  { number: '02', title: 'Serviço público claro', description: 'Explicamos prazos, mudanças, oportunidades, alertas úteis e informações verificadas.' },
+  { number: '03', title: 'Escuta da comunidade', description: 'Recebemos sugestões, denúncias, agendas e histórias de todo o estado.' },
+];
+---
+
+<section class="about section" id="sobre">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-media animate-on-scroll">
+        <img class="about-image-main" src={imagePrimary} alt="Apuração jornalística no Tocantins com rotina urbana e fontes locais" loading="lazy" />
+        <img class="about-image-small" src={imageSecondary} alt="Paisagem do Tocantins com Jalapão, Cerrado e cobertura regional" loading="lazy" />
+      </div>
+
+      <div class="about-content animate-on-scroll">
+        <span class="section-label">{label}</span>
+        <h2 class="about-title">
+          {title}
+          <span class="about-title-accent">{titleAccent}</span>
+        </h2>
+        <p class="about-text">{text1}</p>
+        <p class="about-text">{text2}</p>
+        <div class="about-actions">
+          <a href={ctaPrimary.href} class="btn btn-primary">
+            {ctaPrimary.text}
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+          <a href={ctaSecondary.href} class="btn btn-outline">{ctaSecondary.text}</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-features stagger-children animate-on-scroll">
+      {features.map((feature) => (
+        <div class="about-feature">
+          <span class="about-feature-number">{feature.number}</span>
+          <div class="about-feature-content">
+            <h3 class="about-feature-title">{feature.title}</h3>
+            <p class="about-feature-text">{feature.description}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .about {
+    background:
+      linear-gradient(180deg, #fff 0%, var(--color-bg-cool) 100%);
+    overflow: hidden;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    gap: var(--space-4xl);
+    align-items: center;
+    margin-bottom: var(--space-3xl);
+  }
+
+  .about-media {
+    position: relative;
+    min-height: 520px;
+  }
+
+  .about-image-main,
+  .about-image-small {
+    position: absolute;
+    width: 76%;
+    height: auto;
+    object-fit: cover;
+    box-shadow: var(--shadow-lg);
+    border: 8px solid #fff;
+    border-radius: var(--radius-lg);
+  }
+
+  .about-image-main {
+    left: 0;
+    top: 0;
+    aspect-ratio: 4 / 5;
+    height: 500px;
+  }
+
+  .about-image-small {
+    right: 0;
+    bottom: 0;
+    width: 58%;
+    aspect-ratio: 4 / 3;
+    height: 260px;
+  }
+
+  .about-title {
+    font-family: var(--font-display);
+    font-size: var(--fs-4xl);
+    font-weight: 800;
+    line-height: var(--lh-tight);
+    margin-bottom: var(--space-xl);
+    text-align: left;
+  }
+
+  .about-title-accent {
+    display: block;
+    color: var(--color-primary);
+  }
+
+  .about-text {
+    font-size: var(--fs-md);
+    color: var(--color-text-secondary);
+    line-height: var(--lh-relaxed);
+    margin-bottom: var(--space-lg);
+  }
+
+  .about-actions {
+    display: flex;
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+    flex-wrap: wrap;
+  }
+
+  .about-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+  }
+
+  .about-feature {
+    display: flex;
+    gap: var(--space-lg);
+    padding: var(--space-xl);
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-base);
+    position: relative;
+    overflow: hidden;
+    animation: fadeInUp 500ms var(--ease-out-expo) both;
+  }
+
+  .about-feature::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--color-primary);
+  }
+
+  .about-feature:nth-child(2)::before {
+    background: var(--color-accent);
+  }
+
+  .about-feature:nth-child(3)::before {
+    background: var(--color-service);
+  }
+
+  .about-feature:hover {
+    background: var(--color-bg-pure);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+  }
+
+  .about-feature-number {
+    font-family: var(--font-display);
+    font-size: var(--fs-3xl);
+    color: rgba(23, 107, 58, 0.22);
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
+  .about-feature-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+  }
+
+  .about-feature-title {
+    font-size: var(--fs-base);
+    font-weight: var(--fw-extrabold);
+  }
+
+  .about-feature-text {
+    font-size: var(--fs-sm);
+    color: var(--color-text-muted);
+    line-height: var(--lh-normal);
+  }
+
+  @media (max-width: 900px) {
+    .about-grid,
+    .about-features {
+      grid-template-columns: 1fr;
+    }
+
+    .about-media {
+      min-height: 420px;
+    }
+
+    .about-image-main {
+      height: 390px;
+    }
+
+    .about-image-small {
+      height: 210px;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .about-media {
+      min-height: auto;
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .about-image-main,
+    .about-image-small {
+      position: static;
+      width: 100%;
+      height: 240px;
+    }
+  }
+</style>

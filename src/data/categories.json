@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Cidades",
+    "slug": "cidades",
+    "description": "Palmas, Araguaína, interior, mobilidade, saúde, educação, obras e cotidiano do Tocantins"
+  },
+  {
+    "name": "Política",
+    "slug": "politica",
+    "description": "Governo, Assembleia, prefeituras, câmaras, eleições, decisões públicas e bastidores regionais"
+  },
+  {
+    "name": "Agronegócio",
+    "slug": "agronegocio",
+    "description": "Produção rural, mercado, logística, clima, inovação e desenvolvimento do campo"
+  },
+  {
+    "name": "Economia",
+    "slug": "economia",
+    "description": "Empregos, empresas, comércio, indústria, infraestrutura, investimentos e custo de vida"
+  },
+  {
+    "name": "Segurança",
+    "slug": "seguranca",
+    "description": "Polícia, justiça, trânsito, prevenção, alertas e ocorrências de interesse público"
+  },
+  {
+    "name": "Cultura",
+    "slug": "cultura",
+    "description": "Agenda, música, festas, gastronomia, tradição, arte, memória e identidade tocantinense"
+  },
+  {
+    "name": "Esportes",
+    "slug": "esportes",
+    "description": "Futebol, competições, atletas, lazer, calendário esportivo e iniciativas comunitárias"
+  },
+  {
+    "name": "Serviço",
+    "slug": "servico",
+    "description": "Alertas úteis, prazos, oportunidades, comunicados, direitos e orientação para o dia a dia"
+  }
+]

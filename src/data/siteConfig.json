@@ -1,0 +1,49 @@
+{
+  "name": "JC Tocantins",
+  "description": "Portal de notícias do Tocantins com cobertura local sobre política, cidades, agronegócio, economia, cultura, segurança, esportes e serviços.",
+  "url": "https://www.jctocantins.com.br/",
+  "author": "Redação JC Tocantins",
+  "language": "pt-BR",
+  "logo": "/images/logo-jc-tocantins.svg",
+  "footerLogo": "/images/logo-jc-tocantins-light.svg",
+  "favicon": "/favicon.svg",
+  "logoMark": "JCT",
+  "ctaText": "Enviar notícia",
+  "ctaHref": "/contato",
+  "theme": {
+    "primary": "#176b3a",
+    "accent": "#f2c14e",
+    "font": "newsreader",
+    "dark": "#10231a"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "redacao@jctocantins.com.br",
+    "phone": "",
+    "address": "Tocantins, Brasil",
+    "name": "Redação"
+  },
+  "legal": {
+    "terms_last_updated": "20 de junho de 2026",
+    "privacy_last_updated": "20 de junho de 2026"
+  },
+  "phone": "",
+  "address": "Tocantins, Brasil",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": "Jornalismo regional independente no Tocantins."
+  },
+  "seo": {
+    "title": "JC Tocantins",
+    "description": "Portal de notícias do Tocantins com informação clara sobre Palmas, interior, política, economia, agronegócio, cultura, segurança, esportes e serviços."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "cta": {
+    "title": "Tem uma notícia do Tocantins?",
+    "titleAccent": "Mande para a redação.",
+    "text": "Recebemos sugestões de pauta, alertas de serviço, denúncias, agendas culturais, fotos e histórias de interesse público no Tocantins."
+  },
+  "about": "Portal de notícias do Tocantins feito para acompanhar cidades, política, agronegócio, economia, cultura, segurança, esportes, serviços e personagens que fazem o estado acontecer.",
+  "social": [
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/",
+      "icon": "<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><rect x=\"2\" y=\"2\" width=\"20\" height=\"20\" rx=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"17.5\" cy=\"6.5\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://www.youtube.com/",
+      "icon": "<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z\"/><polygon points=\"9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+    },
+    {
+      "label": "WhatsApp",
+      "href": "https://wa.me/",
+      "icon": "<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M20.5 11.8a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.3-4.7a8.5 8.5 0 1 1 16.2-4z\"/><path d=\"M8.8 8.7c.2-.5.4-.5.7-.5h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2.1.4 0 .6l-.4.6c-.1.1-.2.3-.1.5.4.8 1.1 1.6 2.1 2.1.2.1.4.1.5-.1l.7-.8c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .6-.4 1.4-1 1.7-.5.3-1.2.3-2.1 0-2.8-.9-4.8-2.9-5.7-5.4-.3-.8-.2-1.4 0-1.9z\"/></svg>"
+    }
+  ],
+  "columns": [
+    {
+      "heading": "Navegação",
+      "links": [
+        { "href": "/", "label": "Home" },
+        { "href": "/blog", "label": "Notícias" },
+        { "href": "/sobre", "label": "Sobre" },
+        { "href": "/contato", "label": "Enviar notícia" },
+        { "href": "/politica-editorial", "label": "Política Editorial" },
+        { "href": "/privacidade", "label": "Privacidade" },
+        { "href": "/politica-de-cookies", "label": "Política de Cookies" },
+        { "href": "/correcoes-e-retratacoes", "label": "Correções e Retratações" },
+        { "href": "/monetizacao-e-transparencia", "label": "Monetização e Transparência" },
+        { "href": "/politica-de-ia", "label": "Uso de Inteligência Artificial" },
+        { "href": "/termos", "label": "Termos de Uso" }
+      ]
+    },
+    {
+      "heading": "Editorias",
+      "links": [
+        { "href": "/blog?cat=cidades", "label": "Cidades" },
+        { "href": "/blog?cat=politica", "label": "Política" },
+        { "href": "/blog?cat=agronegocio", "label": "Agronegócio" },
+        { "href": "/blog?cat=economia", "label": "Economia" },
+        { "href": "/blog?cat=seguranca", "label": "Segurança" },
+        { "href": "/blog?cat=cultura", "label": "Cultura" },
+        { "href": "/blog?cat=esportes", "label": "Esportes" },
+        { "href": "/blog?cat=servico", "label": "Serviço" }
+      ]
+    }
+  ],
+  "copyright": "© {year} JC Tocantins. Todos os direitos reservados.",
+  "disclaimer": "Jornalismo regional independente. Informações de serviço podem mudar por decisão de órgãos públicos, operadores e fontes responsáveis."
+}
